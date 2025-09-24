@@ -1,0 +1,246 @@
+
+.main {
+  margin: 70px 0 0 0; /* ✅ leaves space for header */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #fdfbfb, #ebedee);
+  padding: 3rem 2rem; /* ⬆️ increased padding for more space */
+  gap: 3rem;          /* ⬆️ slightly more gap */
+  flex-wrap: wrap;
+  min-height: 500px;  /* ⬆️ increased height */
+  height: fit-content;
+  border-radius: 20px;
+}
+
+.sub {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;   /* ⬆️ bigger spacing between items */
+  flex: 1;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.5rem;  /* ⬆️ bigger font */
+  font-weight: 700;
+  color: #333;
+  text-align: left;
+
+     &:hover {
+    color: rgb(68, 17, 117);
+  }
+}
+.sub1 {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sub1 img {
+  max-width: 100%;
+  height: auto;
+  max-height: 420px; /* ⬆️ image size increased */
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(64, 57, 57, 0.25);
+}
+
+/* -------------------
+   Tablet Responsive
+------------------- */
+@media (max-width: 1024px) {
+  .main {
+    padding: 2.5rem 1.5rem;
+    gap: 2rem;
+    min-height: 450px; /* ⬆️ taller tablet view */
+  }
+
+  h1 {
+    font-size: 2.1rem;
+  }
+
+  .sub1 img {
+    max-height: 360px;
+  }
+}
+
+@media (max-width: 768px) {
+  .main {
+    flex-direction: column;   /* ✅ stack content */
+    margin-top: 70px;
+    gap: 2rem;
+    padding: 2rem 1.2rem;     /* ✅ reduce padding */
+    min-height: auto;
+  }
+
+  .sub {
+    text-align: center;
+    gap: 1rem;
+  }
+
+  h1 {
+    font-size: 1.8rem;        /* ✅ smaller text */
+    line-height: 1.4;
+  }
+
+  .sub1 img {
+    width: 85%;               /* ✅ smaller image */
+    max-height: 280px;
+  }
+}
+
+/* -------------------
+   Mobile Responsive
+------------------- */
+@media (max-width: 480px) {
+  .main {
+    margin-top: 70px;
+    padding: 1.2rem;         
+    gap: 1rem;
+    border-radius: 12px;
+  }
+
+  .sub {
+    gap: 0.8rem;
+  }
+
+  h1 {
+    font-size: 1.4rem;        /* ✅ even smaller heading */
+    text-align: center;       /* ✅ center text for mobile */
+  }
+
+  .sub1 img {
+    width: 100%;              
+    max-height: 200px;  /* ⬆️ slightly taller for mobile */
+    object-fit: cover;
+  }
+}
+
+.main {
+  margin: 70px 0 0 0; /* space for header */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #fdfbfb, #ebedee);
+  padding: 3rem 2rem;
+  gap: 3rem;
+  flex-wrap: wrap;
+  min-height: 500px;
+  height: fit-content;
+  border-radius: 20px;
+}
+
+.sub {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  flex: 1;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #333; // default black
+  text-align: left;
+  transition: color 0.3s ease;
+
+  &:hover {
+    color: rgb(68, 17, 117); // hover color for desktop
+  }
+}
+
+.sub1 {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sub1 img {
+  max-width: 100%;
+  height: auto;
+  max-height: 420px;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(64, 57, 57, 0.25);
+  transition: all 0.3s ease;
+}
+
+/* -------------------
+   Tablet Responsive
+------------------- */
+@media (max-width: 1024px) {
+  .main {
+    padding: 2.5rem 1.5rem;
+    gap: 2rem;
+    min-height: 450px;
+  }
+
+  h1 {
+    font-size: 2.1rem;
+    color: #333; // force black on tablet
+  }
+
+  .sub1 img {
+    max-height: 360px;
+  }
+}
+
+/* -------------------
+   Mobile Responsive
+------------------- */
+@media (max-width: 768px) {
+  .main {
+    flex-direction: column;
+    margin-top: 70px;
+    gap: 2rem;
+    padding: 2rem 1.2rem;
+    min-height: auto;
+  }
+
+  .sub {
+    text-align: center;
+    gap: 1rem;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+    line-height: 1.4;
+    color: #333; // force black on mobile
+  }
+
+  .sub1 img {
+    width: 85%;
+    max-height: 280px;
+  }
+}
+
+@media (max-width: 480px) {
+  .main {
+    margin-top: 70px;
+    padding: 1.2rem;
+    gap: 1rem;
+    border-radius: 12px;
+  }
+
+  .sub {
+    gap: 0.8rem;
+    color: black;
+  }
+
+  h1 {
+    font-size: 1.4rem;
+    text-align: center;
+    color: #333; // force black on small mobile
+  }
+
+  .sub1 img {
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+  }
+}
+
+
+

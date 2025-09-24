@@ -1,0 +1,204 @@
+
+.main {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  padding: 20px 15px;
+  color: #000;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  border-radius: 12px;
+}
+
+/* ================== Logo Section ================== */
+.img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  background: linear-gradient(135deg, #ffb347, #ffcc33);
+  border-radius: 18px;
+  padding: 6px;
+  width: 130px;
+  height: 160px;
+  transition: all 0.4s ease;
+}
+
+.img .image {
+  height: 150px;
+  width: 130px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+  animation: float 3s ease-in-out infinite, pulse 4s ease-in-out infinite;
+  object-fit: cover;
+  border: 2px solid #fff;
+}
+
+.img .image:hover {
+  transform: scale(1.05) rotate(2deg);
+  box-shadow: 0 0 28px rgba(255, 200, 0, 0.6);
+  filter: brightness(1.1) contrast(1.05);
+}
+
+/* ================== Main Links ================== */
+.mmm {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;   /* center all blocks */
+  align-items: flex-start;
+  gap: 25px;                 /* nice spacing */
+  margin: 20px auto;
+  max-width: 1000px;
+}
+
+.mmm div {
+  flex: 1 1 200px;
+  text-align: center;  /* center content */
+}
+
+.mmm h3 {
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #fff;
+  border-bottom: 2px solid #ffd700;
+  display: inline-block;
+  padding-bottom: 4px;
+  letter-spacing: 0.5px;
+}
+
+.mmm ul {
+  padding: 0;
+  margin: 0;
+}
+
+.mmm li {
+  list-style: none;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #f8f8f8;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  position: relative;
+  padding-left: 18px;
+}
+
+.mmm li::before {
+  content: "▸";
+  color: #ffd700;
+  position: absolute;
+  left: 0;
+  font-weight: bold;
+}
+
+.mmm li:hover {
+  color: #ffd700;
+  transform: translateX(4px);
+}
+
+/* ================== Social Media Icons ================== */
+.sub4 {
+  margin-top: 15px;
+}
+
+.sub4 h3 {
+  margin-bottom: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.sub4 .lll {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+.sub4 .lll a {
+  background: #fff;
+  border-radius: 50%;
+  border: 2px solid #ffd700;
+  height: 42px;
+  width: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  color: #6a11cb;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.sub4 .lll a:hover {
+  transform: translateY(-4px) scale(1.1);
+  background: #ffd700;
+  color: #111;
+  border-color: #fff;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
+}
+
+/* ================== Footer Text ================== */
+.foo {
+  text-align: center;
+  color: #eee;
+  font-size: 12px;
+  margin-top: 18px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* ================== Animations ================== */
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 5px 15px rgba(0,0,0,0.25); }
+  50% { box-shadow: 0 8px 22px rgba(255, 200, 0, 0.5); }
+}
+
+/* ================== Responsive ================== */
+@media (max-width: 768px) {
+  .mmm {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .mmm div {
+    flex: 1 1 100%;
+    text-align: center;
+  }
+
+  .img {
+    width: 120px;
+    height: 140px;
+  }
+
+  .img .image {
+    width: 120px;
+    height: 140px;
+  }
+
+  .sub4 .lll a {
+    width: 36px;
+    height: 36px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .main {
+    padding: 12px;
+  }
+
+  .mmm {
+    gap: 12px;
+  }
+
+  .foo {
+    font-size: 11px;
+  }
+}
+
+
+

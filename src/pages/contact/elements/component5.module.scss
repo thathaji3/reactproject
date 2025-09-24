@@ -1,0 +1,204 @@
+
+.main {
+  margin-top:5rem;
+  margin-bottom: 0rem;
+  max-width: 1300px;
+  margin: 2rem auto;
+  padding: 4rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.main h4 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1a237e;
+  margin-bottom: 1rem;
+  position: relative;
+  animation: fadeDown 1s ease-out;
+}
+
+.main h4::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  margin: 0.6rem auto 0;
+  border-radius: 2px;
+}
+
+/* ✅ Company name block */
+.companyName {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.companyName h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #262729;
+}
+
+.companyName p {
+  font-size: 1rem;
+  color: #b92525;
+}
+
+/* ✅ 2x2 layout for cards (desktop default) */
+.cardsWrapper {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: all 0.4s ease-in-out;
+  position: relative;
+  overflow: hidden;
+  animation: fadeUp 1s ease forwards;
+  opacity: 0;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+}
+
+.cardsWrapper img {
+  width: 70px;
+  height: 70px;
+  margin-bottom: 1rem;
+  border-radius: 50%;
+  padding: 10px;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s ease;
+}
+
+.card:hover img {
+  background: white;
+  transform: scale(1.15) rotate(10deg);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.7);
+}
+
+.cardsWrapper h3 {
+  margin: 0.5rem 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #2575fc;
+  transition: color 0.3s ease;
+}
+
+.card:hover h3 {
+  color: #fff;
+}
+
+.cardsWrapper p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+  transition: color 0.3s ease;
+}
+
+.card:hover p {
+  color: #f5f5f5;
+}
+
+/* Animations */
+@keyframes fadeUp {
+  0% {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeDown {
+  0% {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ===================== RESPONSIVE ===================== */
+
+/* Tablet (<=1024px) */
+@media (max-width: 1024px) {
+  .main {
+    padding: 3rem 2rem;
+  }
+
+  .cardsWrapper {
+    grid-template-columns: repeat(2, 1fr); /* still 2 columns */
+    gap: 1.5rem;
+  }
+
+  .card {
+    padding: 1.5rem;
+  }
+
+  .cardsWrapper h3 {
+    font-size: 1.2rem;
+  }
+
+  .cardsWrapper p {
+    font-size: 0.95rem;
+  }
+}
+
+/* Mobile (<=768px) */
+@media (max-width: 768px) {
+  .main {
+    margin-top:40px;
+    padding: 2rem 1.2rem;
+  }
+
+  .main h4 {
+    font-size: 1.6rem;
+  }
+
+  .companyName h2 {
+    font-size: 1.4rem;
+  }
+
+  .companyName p {
+    font-size: 0.9rem;
+  }
+
+  .cardsWrapper {
+    grid-template-columns: 1fr; /* stack in 1 column */
+    gap: 1.2rem;
+  }
+
+  .card {
+    padding: 1.2rem;
+  }
+
+  .cardsWrapper img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .cardsWrapper h3 {
+    font-size: 1.1rem;
+  }
+
+  .cardsWrapper p {
+    font-size: 0.9rem;
+  }
+}
